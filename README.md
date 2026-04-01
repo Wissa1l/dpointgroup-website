@@ -51,3 +51,7 @@ This project expects at least the following databases and tables:
 
 - Admin access is currently restricted to the email defined in `adminlogin.php`.
 - PHP was not available in the current terminal environment, so runtime testing was not executed here.
+
+## Demo Video
+
+- `Demo.mp4` is included in this repository for a quick project walkthrough.
