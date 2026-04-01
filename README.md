@@ -1,38 +1,53 @@
-# dp
+# DpointGroup Website
 
-Projet web PHP/HTML pour DpointGroup.
+PHP website for DpointGroup featuring user registration, login, contact form, payment flow, and an admin dashboard.
 
-## Contenu
+## Features
 
-- page d'accueil `index.php`
-- inscription et connexion utilisateur
-- connexion admin et tableau de bord
-- formulaire de contact
-- pages de services statiques
+- landing page for DpointGroup services
+- user registration and login
+- admin login and order dashboard
+- contact form
+- service pages for web development, online marketing, events, domaining, advertising support, and training
 
-## Prerequis
+## Tech Stack
 
 - PHP
 - MySQL
-- serveur local type XAMPP, WAMP ou Laragon
+- HTML/CSS
+- JavaScript
 
-## Base de donnees attendue
+## Project Structure
 
-Le projet utilise au moins :
+- `index.php`: main landing page
+- `regirstration.php`: user registration page
+- `login1.php`: user login page
+- `adminlogin.php`: admin login page
+- `dashboard.php`: admin dashboard
+- `payment.php`: payment form page
+- `test.php`: order submission handler
+- `receipt.php`: receipt page
+- `userinformation.php`: contact form handler
 
-- une base `sign_up`
-- une table `usersign`
-- une table `orders`
-- une base `Mycontactdata`
-- une table `visitorinfo`
+## Database Requirements
 
-## Lancement
+This project expects at least the following databases and tables:
 
-1. Placer le projet dans le dossier web de votre serveur local.
-2. Configurer MySQL avec les bases et tables necessaires.
-3. Verifier les identifiants dans `database.php` et `userinformation.php`.
-4. Ouvrir `index.php` dans le navigateur.
+- database `sign_up`
+- table `usersign`
+- table `orders`
+- database `Mycontactdata`
+- table `visitorinfo`
 
-## Note
+## Local Setup
 
-L'acces admin est actuellement limite a l'email defini dans `adminlogin.php`.
+1. Place the project inside your local web server directory.
+2. Create the required MySQL databases and tables.
+3. Check the database credentials in `database.php` and `userinformation.php`.
+4. Start Apache and MySQL from XAMPP, WAMP, Laragon, or another local server.
+5. Open `index.php` in your browser.
+
+## Notes
+
+- Admin access is currently restricted to the email defined in `adminlogin.php`.
+- PHP was not available in the current terminal environment, so runtime testing was not executed here.
