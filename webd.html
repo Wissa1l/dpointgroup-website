@@ -1,0 +1,419 @@
+<?php
+session_start();
+?>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Development</title>
+    <link
+  rel="stylesheet"
+  href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+/>
+    <!--- CSS file --->
+    <link rel="stylesheet" type="text/css" href="css/style1.css">
+
+
+    <!--- icons --->
+    <link rel="stylesheet" href="https://unpkg.com/boxicons@latest/css/boxicons.min.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <!--- fonts --->
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts-googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+</head>
+<body>
+    <!--- Header section --->
+<header>
+    <a href="#" class="logo1"><img src="images/logoDp.png"  class="logo-img"></i></a>
+    <ul class="Main-navlist">
+        <li><a href="index.php#home" >Home</a></li>
+        <li><a href="index.php#about">About Us</a></li>
+        <li><a href="index.php#Services" class="active" >Our Services</a></li>
+        <li><a href="index.php#Reviews">Our Customer</a></li>
+        <li><a href="index.php#Contact">Contact Us</a></li>
+    </ul>
+    <div class="navlist-icon">
+        <a href="index.php"><i class="bx bx-search"></i></a>
+      <!---- <a href="#"><i class="bx bx-cart"></i></a> --->
+        <div class="bx bx-menu" id="menuIcon"></div>
+    </div>
+      
+</header>
+
+<!--Aboout Our Services-->
+<section class="about" id="about">
+    <div class="service-img">
+        <img src="images/wd.png">
+    </div>
+
+    <div class="aboutText">
+        <h2>Web Development <br> </h2>
+        <p>Specializing in custom websites for companies, we offer development<br> in HTML, CSS, Java, PHP, Drupal, HTML5, and Oracle, creating dynamic <br>and static sites with database management and e-commerce technology. 
+            <br>Our services include :<br><a href="#Services" class="iconS"><i class='bx bxl-xing'></i></a> Visually attractive web design 
+            <br><a href="#Services" class="iconS"><i class='bx bxl-xing'></i></a> Advertising formats 
+            <br><a href="#Services" class="iconS"><i class='bx bxl-xing'></i></a> Domain registration 
+            <br><a href="#Services" class="iconS"><i class='bx bxl-xing'></i></a> SEO optimization 
+            <br><a href="#Services" class="iconS"><i class='bx bxl-xing'></i></a> Search engine management  
+            <br><a href="#Services" class="iconS"><i class='bx bxl-xing'></i></a> Corporate branding 
+            <br><a href="#Services" class="iconS"><i class='bx bxl-xing'></i></a> Multilingual translations 
+            <br><a href="#Services" class="iconS"><i class='bx bxl-xing'></i></a> Regular updates 
+            <br><a href="#Services" class="iconS"><i class='bx bxl-xing'></i></a> Design of company stationery and brochures.
+            <br><br><br>
+            <a href="payment.php" class="sev-btn">Order Now<i class="bx bxs-right-arservice-row"></i></a></p>
+    </div>
+</section>
+
+<!--Slides-->
+
+<section class="slide" id="slide">
+    <div class="swiper mySwiper">
+        <div class="swiper-wrapper">
+          
+          <div class="swiper-slide">
+            <img src="images/w1.jpg"/>
+          </div>
+          
+          <div class="swiper-slide">
+            <img src="images/w2.jpg" />
+          </div>
+          <div class="swiper-slide">
+            <img src="images/w4.jpg" />
+          </div>
+          <div class="swiper-slide">
+            <img src="images/w3.jpg" />
+          </div>
+          <div class="swiper-slide">
+            <img src="images/w5.jpg" />
+          </div>
+          <div class="swiper-slide">
+            <img src="images/w7.jpg" />
+          </div>
+          <div class="swiper-slide">
+            <img src="images/w6.jpg" />
+          </div>
+        </div>
+        <div class="swiper-pagination"></div>
+      </div>
+
+
+</section>
+
+<div class="contener">
+  <div class="group">
+      <div class="list">
+        <form action="payment.php" method="post">
+        <div class="top"><img src="images/webd500.jpg" /></div>
+        <div class="center">
+          <a class="lable">Business website</a>
+          <a  class="title"><br>Business website</a>
+            <a class="desc">We craft and build sleek, responsive websites tailored for modern businesses, ensuring a clean and professional online presence.</a>
+        </div>
+        <div class="ratings">
+          <p> <i class='bx bxs-star'></i>5.0 </p>
+      </div>
+      <h5>From 95 $</h5>
+      <input hidden type="text" name="type" value="Web Development">
+      <input hidden type="text" name="title" value="Business website">
+      <input hidden type="text" name="price" value="95 $">
+      <div class="card-buy"><button type="submit" class="card-b" >Buy Now</button></div>
+    </form>
+    </div>
+
+  <div class="list">
+    <form action="payment.php" method="post">
+    <div class="top"><img src="images/webd600.jpg" /></div>
+    <div class="center">
+      <a href="#" class="lable">Fan Websitee</a>
+      <a href="#" class="title"><br>Fan Website</a>
+        <a href="#" class="desc">We create and develop sleek, responsive websites for sports, ensuring a vibrant and engaging online presence.</a>
+    </div>
+    <div class="ratings">
+      <p> <i class='bx bxs-star'></i>5.0 </p>
+  </div>
+  <h5>From 80 $</h5>
+  <input hidden type="text" name="type" value="Web Development">
+  <input hidden type="text" name="title" value="Fan Website">
+  <input hidden type="text" name="price" value="80 $">
+  <div class="card-buy"><button type="submit" class="card-b" >Buy Now</button></div>
+</form>
+</div>
+
+<div class="list">
+  <form action="payment.php" method="post">
+  <div class="top"><img src="images/webd800.jpg" /></div>
+  <div class="center">
+    <a href="#" class="lable">E-commerce Website</a>
+    <a href="#" class="title"><br>E-commerce Website</a>
+      <a href="#" class="desc">We design and develop sleek, responsive websites for product sales, providing a seamless and attractive shopping experience.</a>
+  </div>
+  <div class="ratings">
+    <p> <i class='bx bxs-star'></i>5.0 </p>
+</div>
+<h5>From 95 $</h5>
+<input hidden type="text" name="type" value="Web Development">
+  <input hidden type="text" name="title" value="E-commerce Website">
+  <input hidden type="text" name="price" value="95 $">
+  <div class="card-buy"><button type="submit" class="card-b" >Buy Now</button></div>
+</form>
+</div>
+
+<div class="list">
+  <form action="payment.php" method="post">
+  <div class="top"><img src="images/webd700.jpg" /></div>
+  <div class="center">
+    <a href="#" class="lable">Real Estate Website</a>
+    <a href="#" class="title"><br>Real Estate Website</a>
+      <a href="#" class="desc">
+        We specialize in crafting sophisticated, responsive websites tailored for car sales, ensuring a seamless and captivating shopping experience.</a>
+  </div>
+  <div class="ratings">
+    <p> <i class='bx bxs-star'></i>5.0 </p>
+</div>
+<h5>From 200 $</h5>
+<input hidden type="text" name="type" value="Web Development">
+  <input hidden type="text" name="title" value="Real Estate Website">
+  <input hidden type="text" name="price" value="200 $">
+  <div class="card-buy"><button type="submit" class="card-b" >Buy Now</button></div>
+</form>
+</div>
+  
+</div>
+</div>
+
+
+
+
+
+
+<div class="contener">
+  <div class="group">
+    <div class="list">
+      <form action="payment.php" method="post">
+      <div class="top"><img src="images/webd300.jpg" /></div>
+      <div class="center">
+        <a href="#" class="lable">Webflow website</a>
+        <a href="#" class="title"><br>Business website</a>
+          <a href="#" class="desc">We design and develop sleek, responsive websites tailored for modern businesses, ensuring a clean and professional online presence.</a>
+      </div>
+      <div class="ratings">
+        <p> <i class='bx bxs-star'></i>5.0 </p>
+    </div>
+    <h5>From 85 $</h5>
+    <input hidden type="text" name="type" value="Web Development">
+  <input hidden type="text" name="title" value="Business website">
+  <input hidden type="text" name="price" value="85 $">
+  <div class="card-buy"><button type="submit" class="card-b" >Buy Now</button></div>
+  </form>
+  </div>
+
+  <div class="list">
+    <form action="payment.php" method="post">
+    <div class="top"><img src="images/webd100.jpg" /></div>
+    <div class="center">
+      <a href="#" class="lable">Business website</a>
+      <a href="#" class="title"><br>Business website</a>
+        <a href="#" class="desc">We craft and build sleek, responsive websites tailored for modern businesses, ensuring a clean and professional online presence.</a>
+    </div>
+    <div class="ratings">
+      <p> <i class='bx bxs-star'></i>5.0 </p>
+  </div>
+  <h5>From 100 $</h5>
+  <input hidden type="text" name="type" value="Web Development">
+  <input hidden type="text" name="title" value="Business website">
+  <input hidden type="text" name="price" value="100 $">
+  <div class="card-buy"><button type="submit" class="card-b" >Buy Now</button></div>
+</form>
+</div>
+
+<div class="list">
+  <form action="payment.php" method="post">
+  <div class="top"><img src="images/webd400.jpg" /></div>
+  <div class="center">
+    <a href="#" class="lable">Personal Blog</a>
+    <a href="#" class="title"><br>Personal Blog</a>
+      <a href="#" class="desc">We specialize in creating stylish, responsive websites designed specifically for personal blogs, and engaging online platform.</a>
+  </div>
+  <div class="ratings">
+    <p> <i class='bx bxs-star'></i>5.0 </p>
+</div>
+<h5>From 70 $</h5>
+<input hidden type="text" name="type" value="Web Development">
+  <input hidden type="text" name="title" value="Personal Blog">
+  <input hidden type="text" name="price" value="70 $">
+  <div class="card-buy"><button type="submit" class="card-b" >Buy Now</button></div>
+</form>
+</div>
+
+<div class="list">
+  <form action="payment.php" method="post">
+  <div class="top"><img src="images/webd900.jpg" /></div>
+  <div class="center">
+    <a href="#" class="lable">Restaurant Website</a>
+    <a href="#" class="title"><br>Restaurant Website</a>
+      <a href="#" class="desc">We specialize in creating tailored websites for restaurants, presenting menus and ambiance with style and functionality ...</a>
+  </div>
+  <div class="ratings">
+    <p> <i class='bx bxs-star'></i>5.0 </p>
+</div>
+<h5>From 140 $</h5>
+<input hidden type="text" name="type" value="Web Development">
+  <input hidden type="text" name="title" value="Restaurant Website">
+  <input hidden type="text" name="price" value="140 $">
+  <div class="card-buy"><button type="submit" class="card-b" >Buy Now</button></div>
+</form>
+</div>
+  
+</div>
+</div>
+
+
+
+
+
+
+<div class="contener">
+  <div class="group">
+    <div class="list">
+      <form action="payment.php" method="post">
+      <div class="top"><img src="images/web40.jpg" /></div>
+      <div class="center">
+        <a href="#" class="lable">Webflow website</a>
+        <a href="#" class="title"><br>Webflow website</a>
+          <a href="#" class="desc">We design and develop sleek, responsive websites and ensuring a clean and professional online presence.</a>
+      </div>
+      <div class="ratings">
+        <p> <i class='bx bxs-star'></i>5.0 </p>
+    </div>
+    <h5>From 80 $</h5>
+    <input hidden type="text" name="type" value="Web Development">
+  <input hidden type="text" name="title" value="Webflow website">
+  <input hidden type="text" name="price" value="80 $">
+  <div class="card-buy"><button type="submit" class="card-b" >Buy Now</button></div>
+  </form>
+  </div>
+
+  <div class="list">
+    <form action="payment.php" method="post">
+    <div class="top"><img src="images/web30.jpg" /></div>
+    <div class="center">
+      <a href="#" class="lable">Personal website</a>
+      <a href="#" class="title"><br>Personal website</a>
+        <a href="#" class="desc">We excel in designing custom travel blogs that offer immersive, engaging, and seamlessly functional online experiences.</a>
+    </div>
+    <div class="ratings">
+      <p> <i class='bx bxs-star'></i>5.0 </p>
+  </div>
+  <h5>From 95 $</h5>
+  <input hidden type="text" name="type" value="Web Development">
+  <input hidden type="text" name="title" value="Personal website">
+  <input hidden type="text" name="price" value="95 $">
+  <div class="card-buy"><button type="submit" class="card-b" >Buy Now</button></div>
+</form>
+</div>
+
+<div class="list">
+  <form action="payment.php" method="post">
+  <div class="top"><img src="images/web200.jpg" /></div>
+  <div class="center">
+    <a href="#" class="lable">Personal Blog</a>
+    <a href="#" class="title"><br>Personal Blog</a>
+      <a href="#" class="desc">We specialize in creating stylish, responsive websites designed specifically for personal blogs, and engaging online platform.</a>
+  </div>
+  <div class="ratings">
+    <p> <i class='bx bxs-star'></i>5.0 </p>
+</div>
+<h5>From 100 $</h5>
+<input hidden type="text" name="type" value="Web Development">
+  <input hidden type="text" name="title" value="Personal Blog">
+  <input hidden type="text" name="price" value="100 $">
+  <div class="card-buy"><button type="submit" class="card-b" >Buy Now</button></div>
+</form>
+</div>
+
+<div class="list">
+  <form action="payment.php" method="post">
+  <div class="top"><img src="images/web100.jpg" /></div>
+  <div class="center">
+    <a href="#" class="lable">Restaurant Website</a>
+    <a href="#" class="title"><br>Restaurant Website</a>
+      <a href="#" class="desc">We specialize in creating tailored websites for restaurants, presenting menus and ambiance with style and functionality ...</a>
+  </div>
+  <div class="ratings">
+    <p> <i class='bx bxs-star'></i>5.0 </p>
+</div>
+<h5>From 230 $</h5>
+<input hidden type="text" name="type" value="Web Development">
+  <input hidden type="text" name="title" value="Restaurant Website">
+  <input hidden type="text" name="price" value="230 $">
+  <div class="card-buy"><button type="submit" class="card-b" >Buy Now</button></div>
+</form>
+</div>
+  
+</div>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<footer>
+    <div class="footer-content">
+        <h3><br><br><br><br><br><br>DpointGroup</h3>
+        <p>The company's goal is to satisfy every different need of its customers so that they would contact only Dpointgroup for any request. <br><br><br><br></p>
+
+        <ul class="socials">
+            <li><a href="https://www.instagram.com/dpoint_group/" ><i class='bx bxl-instagram-alt'></i></a></li>
+            <li><a href="https://www.facebook.com/dpointgroupespana/"><i class='bx bxl-facebook'></i></a></li>
+            <li><a href="https://x.com/danielbukin"><i class='bx bxl-twitter'></i></a></li>
+            <li><a href="https://www.linkedin.com/company/dpointgroup"><i class='bx bxl-linkedin-square'></i></a></li>
+            <li><a href="https://www.youtube.com/user/artisticservices"><i class='bx bxl-youtube'></i></a></li>
+        </ul>
+ 
+    </div>
+    <div class="footer-bottom">
+        <p>Copyright &copy;2002-2022 Dpointgroup All rights reserved.</p>
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<script>
+    var swiper = new Swiper(".mySwiper", {
+      effect: "coverflow",
+      grabCursor: true,
+      centeredSlides: true,
+      slidesPerView: "auto",
+      coverflowEffect: {
+        rotate: 50,
+        stretch: 0,
+        depth: 100,
+        modifier: 1,
+        slideShadows: true,
+      },
+      pagination: {
+        el: ".swiper-pagination",
+      },
+    });
+  </script>
+
+    
+</body>
+</html>

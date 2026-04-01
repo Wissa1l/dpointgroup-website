@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Domaining</title>
+    <link
+  rel="stylesheet"
+  href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+/>
+    <!--- CSS file --->
+    <link rel="stylesheet" type="text/css" href="css/style1.css">
+
+    <!--- icons --->
+    <link rel="stylesheet" href="https://unpkg.com/boxicons@latest/css/boxicons.min.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <!--- fonts --->
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts-googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+</head>
+<body>
+    <!--- Header section --->
+<header>
+    <a href="#" class="logo1"><img src="images/logoDp.png"  class="logo-img"></i></a>
+    <ul class="Main-navlist">
+        <li><a href="index.php#home" >Home</a></li>
+        <li><a href="index.php#about">About Us</a></li>
+        <li><a href="index.php#Services" class="active" >Our Services</a></li>
+        <li><a href="index.php#Reviews">Our Customer</a></li>
+        <li><a href="index.php#Contact">Contact Us</a></li>
+    </ul>
+    <div class="navlist-icon">
+        <a href="index.php"><i class="bx bx-search"></i></a>
+      <!---- <a href="#"><i class="bx bx-cart"></i></a> --->
+        <div class="bx bx-menu" id="menuIcon"></div>
+    </div>
+      
+</header>
+
+<!--Aboout Our Services-->
+<section class="about" id="about">
+    <div class="service-img">
+        <img src="images/DNSb.png">
+    </div>
+
+    <div class="aboutText">
+        <h2><br><br>Domaining <br> </h2>
+        <p>We specialize in finding the best domain names for your new projects or investments. With a portfolio of 67 owned domains, we offer premium one-word domains with international TLDs. <br><br>Our expertise ensures you secure the ideal domain to enhance your online presence and brand identity, providing a solid foundation for your digital initiatives.
+            <br><br><br>
+            <a href="payment.php" class="sev-btn">Order Now<i class="bx bxs-right-arservice-row"></i></a>
+        </p>
+    </div>
+</section>
+
+<!--Slides-->
+
+<section class="slide" id="slide">
+    <div class="swiper mySwiper">
+        <div class="swiper-wrapper">
+          <div class="swiper-slide">
+            <img src="images/s4.jpg" />
+          </div>
+          
+          <div class="swiper-slide">
+            <img src="images/s8.jpg" />
+          </div>
+          <div class="swiper-slide">
+            <img src="images/s5.jpg" />
+          </div>
+          <div class="swiper-slide">
+            <img src="images/s7.jpg" />
+          </div>
+          <div class="swiper-slide">
+            <img src="images/s6.jpg" />
+          </div>
+          <div class="swiper-slide">
+            <img src="images/s4.jpg" />
+          </div>
+          <div class="swiper-slide">
+            <img src="images/s9.jpg" />
+          </div>
+        </div>
+        <div class="swiper-pagination"></div>
+      </div>
+
+
+</section>
+
+<footer>
+    <div class="footer-content">
+        <h3><br><br><br><br><br><br>DpointGroup</h3>
+        <p>The company's goal is to satisfy every different need of its customers so that they would contact only Dpointgroup for any request. <br><br><br><br></p>
+
+        <ul class="socials">
+            <li><a href="https://www.instagram.com/dpoint_group/" ><i class='bx bxl-instagram-alt'></i></a></li>
+            <li><a href="https://www.facebook.com/dpointgroupespana/"><i class='bx bxl-facebook'></i></a></li>
+            <li><a href="https://x.com/danielbukin"><i class='bx bxl-twitter'></i></a></li>
+            <li><a href="https://www.linkedin.com/company/dpointgroup"><i class='bx bxl-linkedin-square'></i></a></li>
+            <li><a href="https://www.youtube.com/user/artisticservices"><i class='bx bxl-youtube'></i></a></li>
+        </ul>
+ 
+    </div>
+    <div class="footer-bottom">
+        <p>Copyright &copy;2002-2022 Dpointgroup All rights reserved.</p>
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<script>
+    var swiper = new Swiper(".mySwiper", {
+      effect: "coverflow",
+      grabCursor: true,
+      centeredSlides: true,
+      slidesPerView: "auto",
+      coverflowEffect: {
+        rotate: 50,
+        stretch: 0,
+        depth: 100,
+        modifier: 1,
+        slideShadows: true,
+      },
+      pagination: {
+        el: ".swiper-pagination",
+      },
+    });
+  </script>
+
+
+    
+</body>
+</html>
